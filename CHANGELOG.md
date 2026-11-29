@@ -10,6 +10,10 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 
+## [Unreleased]
+### Added
+- **PowerShell Script** template is now editable in the **Editor | File and Code Templates** settings page.
+
 ## [2.12.0] - 2026-07-19
 ### Changed
 - **Requirement update:** IntelliJ Platform 2026.2 is now the minimal supported version.

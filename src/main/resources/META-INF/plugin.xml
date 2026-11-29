@@ -37,6 +37,7 @@
 
     <fileType name="PowerShell" language="PowerShell" extensions="ps1;psm1;psd1"
               implementationClass="com.intellij.plugin.powershell.PowerShellFileType" />
+    <internalFileTemplate name="PowerShell Script"/>
 
     <lang.parserDefinition language="PowerShell"
                            implementationClass="com.intellij.plugin.powershell.lang.parser.PowerShellParserDefinition"/>
@@ -131,8 +132,10 @@
     <notificationGroup displayType="STICKY_BALLOON" id="PowerShell.MissingExtension" hideFromSettings="true"/>
   </extensions>
 
-  <actions>
-    <action id="NewPowerShellFile" class="com.intellij.plugin.powershell.ide.actions.NewPowerShellFileAction">
+  <actions resource-bundle="messages.MessagesBundle">
+    <action id="NewPowerShellFile"
+            class="com.intellij.plugin.powershell.ide.actions.NewPowerShellFileAction"
+            icon="/icons/powershell_icon.svg">
       <add-to-group group-id="NewGroup" anchor="before" relative-to-action="NewFromTemplate"/>
     </action>
   </actions>
