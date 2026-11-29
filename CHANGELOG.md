@@ -13,6 +13,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 ## [Unreleased]
 ### Added
 - **PowerShell Script** template is now editable in the **Editor | File and Code Templates** settings page.
+- **PowerShell Module** file kind in the **New | PowerShell File** dialog; its template is editable in **Editor | File and Code Templates**. Thanks to @arpitagarwal1301!
 
 ## [2.12.0] - 2026-07-19
 ### Changed
