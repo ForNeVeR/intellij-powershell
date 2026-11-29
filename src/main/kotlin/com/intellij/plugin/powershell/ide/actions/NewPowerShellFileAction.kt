@@ -23,5 +23,6 @@ class NewPowerShellFileAction : CreateFileFromTemplateAction(), DumbAware {
     builder
       .setTitle(MessagesBundle.message("new.file.dialog.title"))
       .addKind(MessagesBundle.message("new.file.kind.script"), PowerShellIcons.FILE, "PowerShell Script.ps1")
+      .addKind(MessagesBundle.message("new.file.kind.module"), PowerShellIcons.FILE, "PowerShell Module.psm1")
   }
 }

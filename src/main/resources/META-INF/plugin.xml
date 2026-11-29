@@ -38,6 +38,7 @@
     <fileType name="PowerShell" language="PowerShell" extensions="ps1;psm1;psd1"
               implementationClass="com.intellij.plugin.powershell.PowerShellFileType" />
     <internalFileTemplate name="PowerShell Script"/>
+    <internalFileTemplate name="PowerShell Module"/>
 
     <lang.parserDefinition language="PowerShell"
                            implementationClass="com.intellij.plugin.powershell.lang.parser.PowerShellParserDefinition"/>
@@ -137,9 +138,6 @@
             class="com.intellij.plugin.powershell.ide.actions.NewPowerShellFileAction"
             icon="/icons/powershell_icon.svg">
       <add-to-group group-id="NewGroup" anchor="before" relative-to-action="NewFromTemplate"/>
-    </action>
-    <action id="NewPowerShellModuleFile" class="com.intellij.plugin.powershell.ide.actions.NewPowerShellModuleFileAction">
-      <add-to-group group-id="NewGroup" anchor="after" relative-to-action="NewPowerShellFile"/>
     </action>
   </actions>
 </idea-plugin>
