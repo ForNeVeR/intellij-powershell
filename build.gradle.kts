@@ -142,7 +142,6 @@ tasks {
     purgeOldFiles = true
     sourceFile = file("src/main/flex/_PowerShellLexer.flex")
     targetRootOutputDir = generatedLexerSourceBase
-    outputs.dir(targetRootOutputDir)
     pathToClass = "com/intellij/plugin/powershell/lang/_PowerShellLexer.java"
     defaultCharacterEncoding = "UTF-8"
   }
@@ -151,7 +150,6 @@ tasks {
     purgeOldFiles = true
     sourceFile = file("src/main/bnf/PowerShell.bnf")
     targetRootOutputDir = generatedParserSourceBase
-    outputs.dir(targetRootOutputDir)
     defaultCharacterEncoding = "UTF-8"
   }
 
