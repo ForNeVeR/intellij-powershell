@@ -11,6 +11,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
+### Fixed
+- [#431](https://github.com/intellij-powershell/intellij-powershell/issues/431): PowerShell executable "pwsh.exe" could not be found. Thanks to @aspire488!
+
 ### Added
 - **PowerShell Script** template is now editable in the **Editor | File and Code Templates** settings page.
 - **PowerShell Module** file kind in the **New | PowerShell File** dialog; its template is editable in **Editor | File and Code Templates**. Thanks to @arpitagarwal1301!
