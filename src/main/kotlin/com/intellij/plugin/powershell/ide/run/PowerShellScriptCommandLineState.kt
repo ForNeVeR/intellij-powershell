@@ -1,7 +1,9 @@
-// SPDX-FileCopyrightText: 2017-2022 Andrey Dernov <https://github.com/ant-druha/>
-// SPDX-FileCopyrightText: 2021-2026 intellij-powershell contributors <https://github.com/intellij-powershell/intellij-powershell>
-//
-// SPDX-License-Identifier: Apache-2.0
+/*
+ * SPDX-FileCopyrightText: 2017-2022 Andrey Dernov <https://github.com/ant-druha/>
+ * SPDX-FileCopyrightText: 2021-2026 intellij-powershell contributors <https://github.com/intellij-powershell/intellij-powershell>
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
 
 package com.intellij.plugin.powershell.ide.run
 
@@ -60,7 +62,7 @@ class PowerShellScriptCommandLineState(
   private fun startProcess(): ProcessHandler {
     try {
       val command = buildCommand(
-        resolveExecutablePath(runConfiguration.executablePath ?: PowerShellSettings.getInstance().getPowerShellExecutable()),
+        resolveExecutablePath(runConfiguration.executablePath ?: PowerShellSettings.getInstance().getPowerShellExecutable()).toString(),
         runConfiguration.scriptPath,
         runConfiguration.getCommandOptions(),
         runConfiguration.scriptParameters
