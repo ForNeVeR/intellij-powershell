@@ -28,7 +28,7 @@ fun findExecutableInPath(pathOrFileNameOrBaseName: String): Path? {
   return PathEnvironmentVariableUtil.findFirst(pathOrFileNameOrBaseName)
 }
 
-fun resolveExecutablePath(pathOrFileNameOrBaseName: String): String {
-  val executable = findExecutableInPath(pathOrFileNameOrBaseName) ?: return pathOrFileNameOrBaseName
-  return runCatching { executable.toRealPath().toString() }.getOrDefault(executable.toString())
+fun resolveExecutablePath(pathOrFileNameOrBaseName: String): Path {
+  val executable = findExecutableInPath(pathOrFileNameOrBaseName) ?: return Path.of(pathOrFileNameOrBaseName)
+  return runCatching { executable.toRealPath() }.getOrDefault(executable)
 }
