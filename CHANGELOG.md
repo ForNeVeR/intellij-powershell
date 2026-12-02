@@ -10,13 +10,17 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 
-## [Unreleased]
+## [2.13.0] - 2026-12-02
+### Changed
+- **Requirement update:** IntelliJ Platform 2026.3 is now the minimal supported version.
+
 ### Fixed
 - [#431](https://github.com/intellij-powershell/intellij-powershell/issues/431): PowerShell executable "pwsh.exe" could not be found. Thanks to @aspire488!
 
 ### Added
 - **PowerShell Script** template is now editable in the **Editor | File and Code Templates** settings page.
 - **PowerShell Module** file kind in the **New | PowerShell File** dialog; its template is editable in **Editor | File and Code Templates**. Thanks to @arpitagarwal1301!
+- [#285: Allow more locations when installing custom PSES](https://github.com/intellij-powershell/intellij-powershell/issues/285). Thanks to @arpitagarwal1301!
 
 ## [2.12.0] - 2026-07-19
 ### Changed
@@ -354,4 +358,5 @@ Initial editor and code completion support:
 [2.10.0]: https://github.com/intellij-powershell/intellij-powershell/compare/v2.9.0...v2.10.0
 [2.11.0]: https://github.com/intellij-powershell/intellij-powershell/compare/v2.10.0...v2.11.0
 [2.12.0]: https://github.com/intellij-powershell/intellij-powershell/compare/v2.11.0...v2.12.0
-[Unreleased]: https://github.com/intellij-powershell/intellij-powershell/compare/v2.12.0...HEAD
+[2.13.0]: https://github.com/intellij-powershell/intellij-powershell/compare/v2.12.0...v2.13.0
+[Unreleased]: https://github.com/intellij-powershell/intellij-powershell/compare/v2.13.0...HEAD
