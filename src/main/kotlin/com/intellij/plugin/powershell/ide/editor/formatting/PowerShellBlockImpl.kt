@@ -1,7 +1,9 @@
-// SPDX-FileCopyrightText: 2017-2018 Andrey Dernov <https://github.com/ant-druha/>
-// SPDX-FileCopyrightText: 2021-2024 intellij-powershell contributors <https://github.com/intellij-powershell/intellij-powershell>
-//
-// SPDX-License-Identifier: Apache-2.0
+/*
+ * SPDX-FileCopyrightText: 2017-2018 Andrey Dernov <https://github.com/ant-druha/>
+ * SPDX-FileCopyrightText: 2021-2026 intellij-powershell contributors <https://github.com/intellij-powershell/intellij-powershell>
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
 
 package com.intellij.plugin.powershell.ide.editor.formatting
 
@@ -26,9 +28,6 @@ import com.intellij.psi.impl.source.SourceTreeToPsiMap
 import com.intellij.psi.impl.source.tree.CompositeElement
 
 
-/**
- * Andrey 05/08/17.
- */
 open class PowerShellBlockImpl(node: ASTNode, wrap: Wrap?, alignment: Alignment?, indent: Indent?, indentSize: Int, commonSettings: CommonCodeStyleSettings, psStyleSettings: PowerShellCodeStyleSettings)
   : AbstractBlock(node, wrap, alignment), PowerShellCodeBlock {
 
@@ -73,7 +72,7 @@ open class PowerShellBlockImpl(node: ASTNode, wrap: Wrap?, alignment: Alignment?
   }
 
 
-  private fun getFirstChildAlignment(children: MutableList<Block>): Alignment? {
+  private fun getFirstChildAlignment(children: List<Block>): Alignment? {
     return children.map { it.alignment }.firstOrNull { it != null }
   }
 
